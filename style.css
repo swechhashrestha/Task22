@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "DM Sans", sans-serif;
+}
+
+.header {
+    border: 2px solid black;
+    height: 700px;
+    width: 100%;
+    color: white;
+    background: url("https://cdn.nimbusthemes.com/2017/09/09233338/Free-Nature-Backgrounds-Sunset-by-Pixabay.jpg") no-repeat center center/cover;
+}
+
+body {
+    color:black;
+    background-color: #f9f9fb;
+}
+
+.logo{
+    font-size: 16px;
+    font-weight: bold;
+    margin-right: 700px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    justify-content:flex-end;
+    align-items: center;
+    margin-right: 150px;
+    margin-top: 20px;
+}
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  vertical-align: middle;
+  font-weight: 500;
+}
+nav ul li a:hover {
+    color: #f39b5d;
+    text-decoration: underline;
+}
+    
+#hero-content {
+    text-align: center;
+    justify-content: center;
+}
+
+.hero h1{
+    font-size: 60px;
+    margin-top: 200px;
+}
+
+.hero p {
+    font-size: 70px;
+    margin-top: 20px;
+}
+
+.hero-icon {
+    text-align: center;
+    margin-top: 50px;
+    font-size: 20px;
+}
+
+.hero-icon i {
+    margin: 0 12px;
+}
+
+.hero-icon i:hover {
+    color: #f39b5d;
+}
+
+.about {
+    padding: 80px;
+}
+
+.about-container {
+    display: flex;
+    gap: 100px;
+    align-items: center;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.about-img img {
+    width: 500px;
+    height: 500px;
+    margin-right: 20px;
+}
+
+.about-text h2 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.about-text p {
+    margin: 20px 0;
+}
+
+.skill {
+    margin: 15px 0;
+}
+
+.progress {
+    border:3px solid black;
+    background: #fefcfc;
+    border-radius: 5px;
+    margin-top: 8px;
+}
+
+.progress div {
+    background: #111;
+}
+
+.buttons {
+    margin-top: 20px;
+}
+
+.btn-first, .btn-second {
+    padding: 12px 25px;
+    border-style: groove;
+    margin-top: 20px;
+    margin-right: 10px;
+    border-radius: 3px;
+}
+
+.btn-first {
+    background: #111;
+    color: #fff;
+}
+
+.btn-first:hover {
+    background: #352e51;
+}
+
+.btn-second {
+    background: transparent;
+    color: #111;
+}
+
+.btn-second:hover {
+    background: #111;
+    color: #fff;
+}
+.services{
+    background-color: gainsboro;
+    padding: 100px;
+}
+.services h2{
+    text-align: center;
+    font-size: 2.5rem;
+}
+.services-card {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 80px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.service-box {
+    background: white;
+    padding: 50px;
+    width: 300px;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
